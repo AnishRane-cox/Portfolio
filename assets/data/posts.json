@@ -1,5 +1,11 @@
 [
  {
+  "title": "AI vs Machine Learning vs Deep Learning: What’s the Difference?",
+  "date": "2026-12-04",
+  "url": "https://mlaiinsightshub.blog/ai-vs-machine-learning-vs-deep-learning/",
+  "tag": "AI Foundations & Core Concepts"
+ },
+ {
   "title": "Fatigue Failure and S-N Curves: Stages, Endurance Limit, Example",
   "date": "2026-11-26",
   "url": "https://mlaiinsightshub.blog/fatigue-failure-and-s-n-curves-explained/",
@@ -28,11 +34,5 @@
   "date": "2026-11-12",
   "url": "https://mlaiinsightshub.blog/heat-exchangers-types-and-sizing-lmtd-ntu/",
   "tag": "Thermal Systems"
- },
- {
-  "title": "Factor of Safety and Stress-Strain Curve: Worked Examples",
-  "date": "2026-11-10",
-  "url": "https://mlaiinsightshub.blog/stress-strain-factor-of-safety-worked-examples/",
-  "tag": "Mechanical Engineering"
  }
 ]
