@@ -1,5 +1,11 @@
 [
  {
+  "title": "How ABS Works: Wheel Slip, Sensors and Control Logic",
+  "date": "2026-12-07",
+  "url": "https://mlaiinsightshub.blog/how-abs-works-wheel-slip-control/",
+  "tag": "Braking & Steering"
+ },
+ {
   "title": "AI vs Machine Learning vs Deep Learning: What’s the Difference?",
   "date": "2026-12-04",
   "url": "https://mlaiinsightshub.blog/ai-vs-machine-learning-vs-deep-learning/",
@@ -28,11 +34,5 @@
   "date": "2026-11-17",
   "url": "https://mlaiinsightshub.blog/how-to-choose-a-bearing-and-calculate-l10-life/",
   "tag": "Mechanical Engineering"
- },
- {
-  "title": "Heat Exchanger Types and Sizing: Shell-and-Tube, Plate, LMTD and NTU",
-  "date": "2026-11-12",
-  "url": "https://mlaiinsightshub.blog/heat-exchangers-types-and-sizing-lmtd-ntu/",
-  "tag": "Thermal Systems"
  }
 ]
