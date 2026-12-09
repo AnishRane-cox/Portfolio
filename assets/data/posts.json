@@ -1,5 +1,11 @@
 [
  {
+  "title": "Drag Coefficient Explained: Formula, Values and Examples",
+  "date": "2026-12-09",
+  "url": "https://mlaiinsightshub.blog/drag-coefficient-explained-formula-values/",
+  "tag": "Aerodynamics"
+ },
+ {
   "title": "How ABS Works: Wheel Slip, Sensors and Control Logic",
   "date": "2026-12-07",
   "url": "https://mlaiinsightshub.blog/how-abs-works-wheel-slip-control/",
@@ -21,18 +27,12 @@
   "title": "Vapor Compression Refrigeration Cycle: Diagram, COP and Worked Example",
   "date": "2026-11-24",
   "url": "https://mlaiinsightshub.blog/vapour-compression-refrigeration-cycle-cop-explained/",
-  "tag": "Thermal Systems"
+  "tag": "Mechanical Engineering"
  },
  {
   "title": "Turbocharger vs Supercharger: Difference, How Each Works, Which Is Better",
   "date": "2026-11-19",
   "url": "https://mlaiinsightshub.blog/turbocharger-vs-supercharger-differences/",
-  "tag": "Mechanical Engineering"
- },
- {
-  "title": "Bearing Life Calculation: Choose a Bearing and Find L10 Life",
-  "date": "2026-11-17",
-  "url": "https://mlaiinsightshub.blog/how-to-choose-a-bearing-and-calculate-l10-life/",
   "tag": "Mechanical Engineering"
  }
 ]
