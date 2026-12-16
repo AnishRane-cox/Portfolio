@@ -1,5 +1,11 @@
 [
  {
+  "title": "How Transformers and Large Language Models Work (Without the Maths Headache)",
+  "date": "2026-12-16",
+  "url": "https://mlaiinsightshub.blog/how-transformers-and-large-language-models-work/",
+  "tag": "AI Foundations & Core Concepts"
+ },
+ {
   "title": "Types of Vehicle Chassis: Ladder, Monocoque, Space Frame, Skateboard",
   "date": "2026-12-14",
   "url": "https://mlaiinsightshub.blog/types-of-vehicle-chassis-explained/",
@@ -28,11 +34,5 @@
   "date": "2026-12-04",
   "url": "https://mlaiinsightshub.blog/ai-vs-machine-learning-vs-deep-learning/",
   "tag": "AI Foundations & Core Concepts"
- },
- {
-  "title": "Fatigue Failure and S-N Curves: Stages, Endurance Limit, Example",
-  "date": "2026-11-26",
-  "url": "https://mlaiinsightshub.blog/fatigue-failure-and-s-n-curves-explained/",
-  "tag": "Mechanical Engineering"
  }
 ]
