@@ -1,5 +1,11 @@
 [
  {
+  "title": "Disc vs Drum Brakes: Differences, Pros, Cons and Uses",
+  "date": "2026-12-18",
+  "url": "https://mlaiinsightshub.blog/disc-vs-drum-brakes-differences/",
+  "tag": "Braking & Steering"
+ },
+ {
   "title": "How Transformers and Large Language Models Work (Without the Maths Headache)",
   "date": "2026-12-16",
   "url": "https://mlaiinsightshub.blog/how-transformers-and-large-language-models-work/",
@@ -28,11 +34,5 @@
   "date": "2026-12-07",
   "url": "https://mlaiinsightshub.blog/how-abs-works-wheel-slip-control/",
   "tag": "Braking & Steering"
- },
- {
-  "title": "AI vs Machine Learning vs Deep Learning: What’s the Difference?",
-  "date": "2026-12-04",
-  "url": "https://mlaiinsightshub.blog/ai-vs-machine-learning-vs-deep-learning/",
-  "tag": "AI Foundations & Core Concepts"
  }
 ]
